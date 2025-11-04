@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yedu Krishnan - Portfolio</title>
+    <meta name="description" content="Yedu Krishnan's portfolio: B.Tech CSE student passionate about innovative solutions like poverty prediction using ML.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Yedu Krishnan</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="about" class="hero">
+        <div id="particles-js"></div>
+        <div class="hero-content">
+            <img src="Photograph.jpg" alt="Yedu Krishnan" class="profile-img">
+            <h1>Hello, I'm Yedu Krishnan</h1>
+            <p>B.Tech (CSE) student passionate about building innovative, real-world solutions. I blend creativity, technology, and problem-solving to craft impactful projects.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <h2>Education</h2>
+        <div class="education-list">
+            <div class="education-item">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>B.Tech, Computer Science & Engineering</h3>
+                <p>College of Engineering, Thrikkaripur (2021–2025)</p>
+            </div>
+            <div class="education-item">
+                <i class="fas fa-school"></i>
+                <h3>HSC</h3>
+                <p>GHSS Cheemeni, Kasaragod (2021)</p>
+            </div>
+            <div class="education-item">
+                <i class="fas fa-book"></i>
+                <h3>SSLC</h3>
+                <p>GVHSS Kayyur, Kasaragod (2019)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card" onclick="openModal('poverty')">
+                <i class="fas fa-satellite"></i>
+                <h3>Predicting Poverty Level from Satellite Imagery</h3>
+                <p>Tech Stack: HTML, CSS, JavaScript, Python, SQL</p>
+                <p>Developed a machine learning web app analyzing satellite imagery to assess poverty levels.</p>
+            </div>
+            <div class="project-card" onclick="openModal('bus')">
+                <i class="fas fa-bus"></i>
+                <h3>College Bus Tracking System</h3>
+                <p>Tech Stack: HTML, CSS, PHP, JavaScript, MySQL, Google Maps API</p>
+                <p>Built a real-time bus tracking and management platform using Google Maps API.</p>
+            </div>
+            <div class="project-card" onclick="openModal('bus')">
+                <i class="fas fa-sticky-note"></i>
+                <h3>TaskOra</h3>
+                <p>Tech Stack: REACT</p>
+                <p>A smart task management app for efficiently organizing, tracking, and prioritizing daily tasks.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <section id="skills" class="section">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-java"></i>
+                <h4>Java</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h4>Python</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js-square"></i>
+                <h4>JavaScript</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-react"></i>
+                <h4>React</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h4>SQL</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h4>HTML</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h4>CSS</h4>
+            </div>
+
+            <!-- <div class="skill-card">
+                <i class="fab fa-php"></i>
+                <h4>PHP</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-brain"></i>
+                <h4>Machine Learning</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-network-wired"></i>
+                <h4>CNNs</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-globe"></i>
+                <h4>Web Development & APIs</h4>
+            </div> -->
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <p>Let's connect! I’m open to collaboration, internships, and projects.</p>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p><a href="mailto:yedukrishnan321@gmail.com">yedukrishnan321@gmail.com</a></p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 80787 70364</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Kasaragod, Kerala</p>
+                </div>
+            </div>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" required>
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required>
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" required></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+        <p class="note">This form is client-side only — please email me directly.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Yedu Krishnan. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
